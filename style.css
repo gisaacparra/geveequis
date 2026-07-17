@@ -1,5 +1,6 @@
 body{
-    background-color: rgb(141, 141, 141);
+    background-color: black;
+    zoom: 1.0;
 }
 h1{
     color: red;
@@ -7,42 +8,67 @@ h1{
     font-size: 80px;
     margin-top: 40px;
     margin-bottom: 0px;
-    font-family: Arial-black, sans-serif;
+    border: 2px solid red;
+    padding: 10px;
+    border-radius: 30px;
+    margin-left: 2  00px;
+    margin-right: 200px;
+    font-family: bahnschrift;
+    text-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px red;
 }
 h2{
-    color: black;
+    color: red  ;
     text-align: center;
     font-size: 25px;
     margin-top: 20px;
     font-family: microsoft yahei;
 }
 h3{
-    color: black;
+    color: red;
     text-align: center;
     font-size: 20px;
     margin-top: 200px;
     font-family: microsoft yahei;
 }
 p{
-    color: black;
-    text-align: center;
+    color: white;
+    text-align: left;
     font-size: 20px;
     margin-top: 70px;
-    font-family: microsoft yahei;
+    font-family: microsoft yahei;   
+    margin-left: 50px;
+    margin-right: 900px;
+    border: 2px solid red; 
+    padding: 20px;
+    border-radius: 30px;
+
+}
+h4{
+color: white;
+text-align: center;
+margin-top: -280px;
+font-family: microsoft yahei;
+margin-left: 1010px;
+margin-bottom: 0px;
+
 }
 .logo{
     display: block;
     margin-left: auto;
     margin-right: auto;
-    margin-top: 0px;
+    margin-top: 15px;
+    border: 2px solid red;
+    padding: 5px;
+    border-radius: 30px;
     position: absolute;
-    top: 20px;
-    left: 20px;
+    top: 30px;
+    left: 50px;
     width: 100px;
 }
-.imagen1{
-position: center;
-display: inline-block;
-margin-left: auto;
-margin-right: auto;
+.skin{
+  width: 600px;
+  height: 600px;
+  position: absolute;
+  top: 32%;
+  margin-left: 60%;
 }
